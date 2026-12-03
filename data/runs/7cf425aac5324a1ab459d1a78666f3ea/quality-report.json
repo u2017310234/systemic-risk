@@ -1,0 +1,191 @@
+{
+  "status": "warning",
+  "srisk_coverage_ratio": 0.3103448275862069,
+  "alerts": [
+    {
+      "code": "LOW_COVERAGE",
+      "severity": "warning",
+      "bank_id": null,
+      "message": "SRISK coverage 9/29; threshold 80%"
+    },
+    {
+      "code": "INCOMPLETE_UNIVERSE",
+      "severity": "warning",
+      "bank_id": null,
+      "message": "Covered subtotal is not the full-system total"
+    },
+    {
+      "code": "UNSPECIFIED_ACCOUNTING",
+      "severity": "warning",
+      "bank_id": "BARC",
+      "message": "Accounting basis not supplied"
+    },
+    {
+      "code": "INPUT_WARNING",
+      "severity": "warning",
+      "bank_id": "BARC",
+      "message": "yahoo_current_research_not_point_in_time_verified"
+    },
+    {
+      "code": "INPUT_WARNING",
+      "severity": "warning",
+      "bank_id": "BARC",
+      "message": "yahoo_current_research_not_point_in_time_verified"
+    },
+    {
+      "code": "UNSPECIFIED_ACCOUNTING",
+      "severity": "warning",
+      "bank_id": "BNP",
+      "message": "Accounting basis not supplied"
+    },
+    {
+      "code": "INPUT_WARNING",
+      "severity": "warning",
+      "bank_id": "BNP",
+      "message": "yahoo_current_research_not_point_in_time_verified"
+    },
+    {
+      "code": "INPUT_WARNING",
+      "severity": "warning",
+      "bank_id": "BNP",
+      "message": "yahoo_current_research_not_point_in_time_verified"
+    },
+    {
+      "code": "UNSPECIFIED_ACCOUNTING",
+      "severity": "warning",
+      "bank_id": "DBK",
+      "message": "Accounting basis not supplied"
+    },
+    {
+      "code": "INPUT_WARNING",
+      "severity": "warning",
+      "bank_id": "DBK",
+      "message": "yahoo_current_research_not_point_in_time_verified"
+    },
+    {
+      "code": "INPUT_WARNING",
+      "severity": "warning",
+      "bank_id": "DBK",
+      "message": "yahoo_current_research_not_point_in_time_verified"
+    },
+    {
+      "code": "UNSPECIFIED_ACCOUNTING",
+      "severity": "warning",
+      "bank_id": "GLE",
+      "message": "Accounting basis not supplied"
+    },
+    {
+      "code": "INPUT_WARNING",
+      "severity": "warning",
+      "bank_id": "GLE",
+      "message": "yahoo_current_research_not_point_in_time_verified"
+    },
+    {
+      "code": "INPUT_WARNING",
+      "severity": "warning",
+      "bank_id": "GLE",
+      "message": "yahoo_current_research_not_point_in_time_verified"
+    },
+    {
+      "code": "UNSPECIFIED_ACCOUNTING",
+      "severity": "warning",
+      "bank_id": "HSBC",
+      "message": "Accounting basis not supplied"
+    },
+    {
+      "code": "INPUT_WARNING",
+      "severity": "warning",
+      "bank_id": "HSBC",
+      "message": "yahoo_current_research_not_point_in_time_verified"
+    },
+    {
+      "code": "INPUT_WARNING",
+      "severity": "warning",
+      "bank_id": "HSBC",
+      "message": "yahoo_current_research_not_point_in_time_verified"
+    },
+    {
+      "code": "UNSPECIFIED_ACCOUNTING",
+      "severity": "warning",
+      "bank_id": "ING",
+      "message": "Accounting basis not supplied"
+    },
+    {
+      "code": "INPUT_WARNING",
+      "severity": "warning",
+      "bank_id": "ING",
+      "message": "yahoo_current_research_not_point_in_time_verified"
+    },
+    {
+      "code": "INPUT_WARNING",
+      "severity": "warning",
+      "bank_id": "ING",
+      "message": "yahoo_current_research_not_point_in_time_verified"
+    },
+    {
+      "code": "UNSPECIFIED_ACCOUNTING",
+      "severity": "warning",
+      "bank_id": "SAN",
+      "message": "Accounting basis not supplied"
+    },
+    {
+      "code": "INPUT_WARNING",
+      "severity": "warning",
+      "bank_id": "SAN",
+      "message": "yahoo_current_research_not_point_in_time_verified"
+    },
+    {
+      "code": "INPUT_WARNING",
+      "severity": "warning",
+      "bank_id": "SAN",
+      "message": "yahoo_current_research_not_point_in_time_verified"
+    },
+    {
+      "code": "UNSPECIFIED_ACCOUNTING",
+      "severity": "warning",
+      "bank_id": "STAN",
+      "message": "Accounting basis not supplied"
+    },
+    {
+      "code": "INPUT_WARNING",
+      "severity": "warning",
+      "bank_id": "STAN",
+      "message": "yahoo_current_research_not_point_in_time_verified"
+    },
+    {
+      "code": "INPUT_WARNING",
+      "severity": "warning",
+      "bank_id": "STAN",
+      "message": "yahoo_current_research_not_point_in_time_verified"
+    },
+    {
+      "code": "UNSPECIFIED_ACCOUNTING",
+      "severity": "warning",
+      "bank_id": "UBS",
+      "message": "Accounting basis not supplied"
+    },
+    {
+      "code": "INPUT_WARNING",
+      "severity": "warning",
+      "bank_id": "UBS",
+      "message": "yahoo_current_research_not_point_in_time_verified"
+    },
+    {
+      "code": "INPUT_WARNING",
+      "severity": "warning",
+      "bank_id": "UBS",
+      "message": "yahoo_current_research_not_point_in_time_verified"
+    },
+    {
+      "code": "COVERAGE_LOSS",
+      "severity": "warning",
+      "bank_id": null,
+      "message": "Previously covered banks now missing: BAC, C, GS, JPM, MS, RBC, STT, TD, WFC"
+    }
+  ],
+  "thresholds": {
+    "min_srisk_coverage": 0.8,
+    "snapshot_max_calendar_days": 7,
+    "fundamentals_warning_days": 100
+  }
+}
