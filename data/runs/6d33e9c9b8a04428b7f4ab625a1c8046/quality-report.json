@@ -1,0 +1,59 @@
+{
+  "status": "warning",
+  "srisk_coverage_ratio": 0.06896551724137931,
+  "alerts": [
+    {
+      "code": "LOW_COVERAGE",
+      "severity": "warning",
+      "bank_id": null,
+      "message": "SRISK coverage 2/29; threshold 80%"
+    },
+    {
+      "code": "INCOMPLETE_UNIVERSE",
+      "severity": "warning",
+      "bank_id": null,
+      "message": "Covered subtotal is not the full-system total"
+    },
+    {
+      "code": "UNSPECIFIED_ACCOUNTING",
+      "severity": "warning",
+      "bank_id": "RBC",
+      "message": "Accounting basis not supplied"
+    },
+    {
+      "code": "INPUT_WARNING",
+      "severity": "warning",
+      "bank_id": "RBC",
+      "message": "yahoo_current_research_not_point_in_time_verified"
+    },
+    {
+      "code": "INPUT_WARNING",
+      "severity": "warning",
+      "bank_id": "RBC",
+      "message": "yahoo_current_research_not_point_in_time_verified"
+    },
+    {
+      "code": "UNSPECIFIED_ACCOUNTING",
+      "severity": "warning",
+      "bank_id": "TD",
+      "message": "Accounting basis not supplied"
+    },
+    {
+      "code": "INPUT_WARNING",
+      "severity": "warning",
+      "bank_id": "TD",
+      "message": "yahoo_current_research_not_point_in_time_verified"
+    },
+    {
+      "code": "INPUT_WARNING",
+      "severity": "warning",
+      "bank_id": "TD",
+      "message": "yahoo_current_research_not_point_in_time_verified"
+    }
+  ],
+  "thresholds": {
+    "min_srisk_coverage": 0.8,
+    "snapshot_max_calendar_days": 7,
+    "fundamentals_warning_days": 100
+  }
+}
