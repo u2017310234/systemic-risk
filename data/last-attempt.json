@@ -1,13 +1,13 @@
 {
   "mode": "production",
-  "target_date": "2027-01-01",
-  "evaluated_at": "2027-01-01T03:50:36.628009+00:00",
+  "target_date": "2027-01-02",
+  "evaluated_at": "2027-01-02T03:31:44.915273+00:00",
   "basis": "market_metrics",
-  "fresh_eligible_count": 19,
+  "fresh_eligible_count": 26,
   "metric_status": {
     "mes": {
       "JPM": {
-        "requested_date": "2027-01-01",
+        "requested_date": "2027-01-02",
         "observation_date": "2026-12-31",
         "calendar": "XNYS",
         "calendar_scope": "primary_equity",
@@ -20,7 +20,7 @@
         "freshness": "fresh"
       },
       "BAC": {
-        "requested_date": "2027-01-01",
+        "requested_date": "2027-01-02",
         "observation_date": "2026-12-31",
         "calendar": "XNYS",
         "calendar_scope": "primary_equity",
@@ -33,7 +33,7 @@
         "freshness": "fresh"
       },
       "C": {
-        "requested_date": "2027-01-01",
+        "requested_date": "2027-01-02",
         "observation_date": "2026-12-31",
         "calendar": "XNYS",
         "calendar_scope": "primary_equity",
@@ -46,7 +46,7 @@
         "freshness": "fresh"
       },
       "WFC": {
-        "requested_date": "2027-01-01",
+        "requested_date": "2027-01-02",
         "observation_date": "2026-12-31",
         "calendar": "XNYS",
         "calendar_scope": "primary_equity",
@@ -59,7 +59,7 @@
         "freshness": "fresh"
       },
       "GS": {
-        "requested_date": "2027-01-01",
+        "requested_date": "2027-01-02",
         "observation_date": "2026-12-31",
         "calendar": "XNYS",
         "calendar_scope": "primary_equity",
@@ -72,7 +72,7 @@
         "freshness": "fresh"
       },
       "MS": {
-        "requested_date": "2027-01-01",
+        "requested_date": "2027-01-02",
         "observation_date": "2026-12-31",
         "calendar": "XNYS",
         "calendar_scope": "primary_equity",
@@ -85,7 +85,7 @@
         "freshness": "fresh"
       },
       "BK": {
-        "requested_date": "2027-01-01",
+        "requested_date": "2027-01-02",
         "observation_date": null,
         "calendar": "XNYS",
         "calendar_scope": "primary_equity",
@@ -98,7 +98,7 @@
         "freshness": "unavailable"
       },
       "STT": {
-        "requested_date": "2027-01-01",
+        "requested_date": "2027-01-02",
         "observation_date": "2026-12-31",
         "calendar": "XNYS",
         "calendar_scope": "primary_equity",
@@ -111,7 +111,7 @@
         "freshness": "fresh"
       },
       "ICBC": {
-        "requested_date": "2027-01-01",
+        "requested_date": "2027-01-02",
         "observation_date": "2026-12-31",
         "calendar": "XHKG",
         "calendar_scope": "primary_equity",
@@ -124,7 +124,7 @@
         "freshness": "fresh"
       },
       "CCB": {
-        "requested_date": "2027-01-01",
+        "requested_date": "2027-01-02",
         "observation_date": "2026-12-31",
         "calendar": "XHKG",
         "calendar_scope": "primary_equity",
@@ -137,7 +137,7 @@
         "freshness": "fresh"
       },
       "ABC": {
-        "requested_date": "2027-01-01",
+        "requested_date": "2027-01-02",
         "observation_date": "2026-12-31",
         "calendar": "XHKG",
         "calendar_scope": "primary_equity",
@@ -150,7 +150,7 @@
         "freshness": "fresh"
       },
       "BOC": {
-        "requested_date": "2027-01-01",
+        "requested_date": "2027-01-02",
         "observation_date": "2026-12-31",
         "calendar": "XHKG",
         "calendar_scope": "primary_equity",
@@ -163,7 +163,7 @@
         "freshness": "fresh"
       },
       "BOCOM": {
-        "requested_date": "2027-01-01",
+        "requested_date": "2027-01-02",
         "observation_date": "2026-12-31",
         "calendar": "XHKG",
         "calendar_scope": "primary_equity",
@@ -176,72 +176,72 @@
         "freshness": "fresh"
       },
       "HSBC": {
-        "requested_date": "2027-01-01",
-        "observation_date": "2026-12-30",
+        "requested_date": "2027-01-02",
+        "observation_date": "2026-12-31",
         "calendar": "XLON",
         "calendar_scope": "primary_equity",
         "expected_session_date": "2026-12-31",
         "status": "market_closed",
         "calendar_version": "4.13.5",
         "is_session": false,
-        "up_to_date": false,
-        "as_of": "2026-12-30",
-        "freshness": "stale"
+        "up_to_date": true,
+        "as_of": "2026-12-31",
+        "freshness": "fresh"
       },
       "BARC": {
-        "requested_date": "2027-01-01",
-        "observation_date": "2026-12-30",
+        "requested_date": "2027-01-02",
+        "observation_date": "2026-12-31",
         "calendar": "XLON",
         "calendar_scope": "primary_equity",
         "expected_session_date": "2026-12-31",
         "status": "market_closed",
         "calendar_version": "4.13.5",
         "is_session": false,
-        "up_to_date": false,
-        "as_of": "2026-12-30",
-        "freshness": "stale"
+        "up_to_date": true,
+        "as_of": "2026-12-31",
+        "freshness": "fresh"
       },
       "STAN": {
-        "requested_date": "2027-01-01",
-        "observation_date": "2026-12-30",
+        "requested_date": "2027-01-02",
+        "observation_date": "2026-12-31",
         "calendar": "XLON",
         "calendar_scope": "primary_equity",
         "expected_session_date": "2026-12-31",
         "status": "market_closed",
         "calendar_version": "4.13.5",
         "is_session": false,
-        "up_to_date": false,
-        "as_of": "2026-12-30",
-        "freshness": "stale"
+        "up_to_date": true,
+        "as_of": "2026-12-31",
+        "freshness": "fresh"
       },
       "BNP": {
-        "requested_date": "2027-01-01",
-        "observation_date": "2026-12-30",
+        "requested_date": "2027-01-02",
+        "observation_date": "2026-12-31",
         "calendar": "XPAR",
         "calendar_scope": "primary_equity",
         "expected_session_date": "2026-12-31",
         "status": "market_closed",
         "calendar_version": "4.13.5",
         "is_session": false,
-        "up_to_date": false,
-        "as_of": "2026-12-30",
-        "freshness": "stale"
+        "up_to_date": true,
+        "as_of": "2026-12-31",
+        "freshness": "fresh"
       },
       "GLE": {
-        "requested_date": "2027-01-01",
-        "observation_date": "2026-12-30",
+        "requested_date": "2027-01-02",
+        "observation_date": "2026-12-31",
         "calendar": "XPAR",
         "calendar_scope": "primary_equity",
         "expected_session_date": "2026-12-31",
         "status": "market_closed",
         "calendar_version": "4.13.5",
         "is_session": false,
-        "up_to_date": false,
-        "as_of": "2026-12-30",
-        "freshness": "stale"
+        "up_to_date": true,
+        "as_of": "2026-12-31",
+        "freshness": "fresh"
       },
       "DBK": {
-        "requested_date": "2027-01-01",
+        "requested_date": "2027-01-02",
         "observation_date": "2026-12-30",
         "calendar": "XETR",
         "calendar_scope": "primary_equity",
@@ -254,7 +254,7 @@
         "freshness": "fresh"
       },
       "UBS": {
-        "requested_date": "2027-01-01",
+        "requested_date": "2027-01-02",
         "observation_date": "2026-12-30",
         "calendar": "XSWX",
         "calendar_scope": "primary_equity",
@@ -267,33 +267,33 @@
         "freshness": "fresh"
       },
       "ING": {
-        "requested_date": "2027-01-01",
-        "observation_date": "2026-12-30",
+        "requested_date": "2027-01-02",
+        "observation_date": "2026-12-31",
         "calendar": "XAMS",
         "calendar_scope": "primary_equity",
         "expected_session_date": "2026-12-31",
         "status": "market_closed",
         "calendar_version": "4.13.5",
         "is_session": false,
-        "up_to_date": false,
-        "as_of": "2026-12-30",
-        "freshness": "stale"
+        "up_to_date": true,
+        "as_of": "2026-12-31",
+        "freshness": "fresh"
       },
       "SAN": {
-        "requested_date": "2027-01-01",
-        "observation_date": "2026-12-30",
+        "requested_date": "2027-01-02",
+        "observation_date": "2026-12-31",
         "calendar": "XMAD",
         "calendar_scope": "primary_equity",
         "expected_session_date": "2026-12-31",
         "status": "market_closed",
         "calendar_version": "4.13.5",
         "is_session": false,
-        "up_to_date": false,
-        "as_of": "2026-12-30",
-        "freshness": "stale"
+        "up_to_date": true,
+        "as_of": "2026-12-31",
+        "freshness": "fresh"
       },
       "RBC": {
-        "requested_date": "2027-01-01",
+        "requested_date": "2027-01-02",
         "observation_date": "2026-12-31",
         "calendar": "XTSE",
         "calendar_scope": "primary_equity",
@@ -306,7 +306,7 @@
         "freshness": "fresh"
       },
       "TD": {
-        "requested_date": "2027-01-01",
+        "requested_date": "2027-01-02",
         "observation_date": "2026-12-31",
         "calendar": "XTSE",
         "calendar_scope": "primary_equity",
@@ -319,7 +319,7 @@
         "freshness": "fresh"
       },
       "MUFG": {
-        "requested_date": "2027-01-01",
+        "requested_date": "2027-01-02",
         "observation_date": "2026-12-30",
         "calendar": "XTKS",
         "calendar_scope": "primary_equity",
@@ -332,7 +332,7 @@
         "freshness": "fresh"
       },
       "SMFG": {
-        "requested_date": "2027-01-01",
+        "requested_date": "2027-01-02",
         "observation_date": "2026-12-30",
         "calendar": "XTKS",
         "calendar_scope": "primary_equity",
@@ -345,7 +345,7 @@
         "freshness": "fresh"
       },
       "MFG": {
-        "requested_date": "2027-01-01",
+        "requested_date": "2027-01-02",
         "observation_date": "2026-12-30",
         "calendar": "XTKS",
         "calendar_scope": "primary_equity",
@@ -360,7 +360,7 @@
     },
     "lrmes": {
       "JPM": {
-        "requested_date": "2027-01-01",
+        "requested_date": "2027-01-02",
         "observation_date": "2026-12-31",
         "calendar": "XNYS",
         "calendar_scope": "primary_equity",
@@ -373,7 +373,7 @@
         "freshness": "fresh"
       },
       "BAC": {
-        "requested_date": "2027-01-01",
+        "requested_date": "2027-01-02",
         "observation_date": "2026-12-31",
         "calendar": "XNYS",
         "calendar_scope": "primary_equity",
@@ -386,7 +386,7 @@
         "freshness": "fresh"
       },
       "C": {
-        "requested_date": "2027-01-01",
+        "requested_date": "2027-01-02",
         "observation_date": "2026-12-31",
         "calendar": "XNYS",
         "calendar_scope": "primary_equity",
@@ -399,7 +399,7 @@
         "freshness": "fresh"
       },
       "WFC": {
-        "requested_date": "2027-01-01",
+        "requested_date": "2027-01-02",
         "observation_date": "2026-12-31",
         "calendar": "XNYS",
         "calendar_scope": "primary_equity",
@@ -412,7 +412,7 @@
         "freshness": "fresh"
       },
       "GS": {
-        "requested_date": "2027-01-01",
+        "requested_date": "2027-01-02",
         "observation_date": "2026-12-31",
         "calendar": "XNYS",
         "calendar_scope": "primary_equity",
@@ -425,7 +425,7 @@
         "freshness": "fresh"
       },
       "MS": {
-        "requested_date": "2027-01-01",
+        "requested_date": "2027-01-02",
         "observation_date": "2026-12-31",
         "calendar": "XNYS",
         "calendar_scope": "primary_equity",
@@ -438,7 +438,7 @@
         "freshness": "fresh"
       },
       "BK": {
-        "requested_date": "2027-01-01",
+        "requested_date": "2027-01-02",
         "observation_date": null,
         "calendar": "XNYS",
         "calendar_scope": "primary_equity",
@@ -451,7 +451,7 @@
         "freshness": "unavailable"
       },
       "STT": {
-        "requested_date": "2027-01-01",
+        "requested_date": "2027-01-02",
         "observation_date": "2026-12-31",
         "calendar": "XNYS",
         "calendar_scope": "primary_equity",
@@ -464,7 +464,7 @@
         "freshness": "fresh"
       },
       "ICBC": {
-        "requested_date": "2027-01-01",
+        "requested_date": "2027-01-02",
         "observation_date": "2026-12-31",
         "calendar": "XHKG",
         "calendar_scope": "primary_equity",
@@ -477,7 +477,7 @@
         "freshness": "fresh"
       },
       "CCB": {
-        "requested_date": "2027-01-01",
+        "requested_date": "2027-01-02",
         "observation_date": "2026-12-31",
         "calendar": "XHKG",
         "calendar_scope": "primary_equity",
@@ -490,7 +490,7 @@
         "freshness": "fresh"
       },
       "ABC": {
-        "requested_date": "2027-01-01",
+        "requested_date": "2027-01-02",
         "observation_date": "2026-12-31",
         "calendar": "XHKG",
         "calendar_scope": "primary_equity",
@@ -503,7 +503,7 @@
         "freshness": "fresh"
       },
       "BOC": {
-        "requested_date": "2027-01-01",
+        "requested_date": "2027-01-02",
         "observation_date": "2026-12-31",
         "calendar": "XHKG",
         "calendar_scope": "primary_equity",
@@ -516,7 +516,7 @@
         "freshness": "fresh"
       },
       "BOCOM": {
-        "requested_date": "2027-01-01",
+        "requested_date": "2027-01-02",
         "observation_date": "2026-12-31",
         "calendar": "XHKG",
         "calendar_scope": "primary_equity",
@@ -529,72 +529,72 @@
         "freshness": "fresh"
       },
       "HSBC": {
-        "requested_date": "2027-01-01",
-        "observation_date": "2026-12-30",
+        "requested_date": "2027-01-02",
+        "observation_date": "2026-12-31",
         "calendar": "XLON",
         "calendar_scope": "primary_equity",
         "expected_session_date": "2026-12-31",
         "status": "market_closed",
         "calendar_version": "4.13.5",
         "is_session": false,
-        "up_to_date": false,
-        "as_of": "2026-12-30",
-        "freshness": "stale"
+        "up_to_date": true,
+        "as_of": "2026-12-31",
+        "freshness": "fresh"
       },
       "BARC": {
-        "requested_date": "2027-01-01",
-        "observation_date": "2026-12-30",
+        "requested_date": "2027-01-02",
+        "observation_date": "2026-12-31",
         "calendar": "XLON",
         "calendar_scope": "primary_equity",
         "expected_session_date": "2026-12-31",
         "status": "market_closed",
         "calendar_version": "4.13.5",
         "is_session": false,
-        "up_to_date": false,
-        "as_of": "2026-12-30",
-        "freshness": "stale"
+        "up_to_date": true,
+        "as_of": "2026-12-31",
+        "freshness": "fresh"
       },
       "STAN": {
-        "requested_date": "2027-01-01",
-        "observation_date": "2026-12-30",
+        "requested_date": "2027-01-02",
+        "observation_date": "2026-12-31",
         "calendar": "XLON",
         "calendar_scope": "primary_equity",
         "expected_session_date": "2026-12-31",
         "status": "market_closed",
         "calendar_version": "4.13.5",
         "is_session": false,
-        "up_to_date": false,
-        "as_of": "2026-12-30",
-        "freshness": "stale"
+        "up_to_date": true,
+        "as_of": "2026-12-31",
+        "freshness": "fresh"
       },
       "BNP": {
-        "requested_date": "2027-01-01",
-        "observation_date": "2026-12-30",
+        "requested_date": "2027-01-02",
+        "observation_date": "2026-12-31",
         "calendar": "XPAR",
         "calendar_scope": "primary_equity",
         "expected_session_date": "2026-12-31",
         "status": "market_closed",
         "calendar_version": "4.13.5",
         "is_session": false,
-        "up_to_date": false,
-        "as_of": "2026-12-30",
-        "freshness": "stale"
+        "up_to_date": true,
+        "as_of": "2026-12-31",
+        "freshness": "fresh"
       },
       "GLE": {
-        "requested_date": "2027-01-01",
-        "observation_date": "2026-12-30",
+        "requested_date": "2027-01-02",
+        "observation_date": "2026-12-31",
         "calendar": "XPAR",
         "calendar_scope": "primary_equity",
         "expected_session_date": "2026-12-31",
         "status": "market_closed",
         "calendar_version": "4.13.5",
         "is_session": false,
-        "up_to_date": false,
-        "as_of": "2026-12-30",
-        "freshness": "stale"
+        "up_to_date": true,
+        "as_of": "2026-12-31",
+        "freshness": "fresh"
       },
       "DBK": {
-        "requested_date": "2027-01-01",
+        "requested_date": "2027-01-02",
         "observation_date": "2026-12-30",
         "calendar": "XETR",
         "calendar_scope": "primary_equity",
@@ -607,7 +607,7 @@
         "freshness": "fresh"
       },
       "UBS": {
-        "requested_date": "2027-01-01",
+        "requested_date": "2027-01-02",
         "observation_date": "2026-12-30",
         "calendar": "XSWX",
         "calendar_scope": "primary_equity",
@@ -620,33 +620,33 @@
         "freshness": "fresh"
       },
       "ING": {
-        "requested_date": "2027-01-01",
-        "observation_date": "2026-12-30",
+        "requested_date": "2027-01-02",
+        "observation_date": "2026-12-31",
         "calendar": "XAMS",
         "calendar_scope": "primary_equity",
         "expected_session_date": "2026-12-31",
         "status": "market_closed",
         "calendar_version": "4.13.5",
         "is_session": false,
-        "up_to_date": false,
-        "as_of": "2026-12-30",
-        "freshness": "stale"
+        "up_to_date": true,
+        "as_of": "2026-12-31",
+        "freshness": "fresh"
       },
       "SAN": {
-        "requested_date": "2027-01-01",
-        "observation_date": "2026-12-30",
+        "requested_date": "2027-01-02",
+        "observation_date": "2026-12-31",
         "calendar": "XMAD",
         "calendar_scope": "primary_equity",
         "expected_session_date": "2026-12-31",
         "status": "market_closed",
         "calendar_version": "4.13.5",
         "is_session": false,
-        "up_to_date": false,
-        "as_of": "2026-12-30",
-        "freshness": "stale"
+        "up_to_date": true,
+        "as_of": "2026-12-31",
+        "freshness": "fresh"
       },
       "RBC": {
-        "requested_date": "2027-01-01",
+        "requested_date": "2027-01-02",
         "observation_date": "2026-12-31",
         "calendar": "XTSE",
         "calendar_scope": "primary_equity",
@@ -659,7 +659,7 @@
         "freshness": "fresh"
       },
       "TD": {
-        "requested_date": "2027-01-01",
+        "requested_date": "2027-01-02",
         "observation_date": "2026-12-31",
         "calendar": "XTSE",
         "calendar_scope": "primary_equity",
@@ -672,7 +672,7 @@
         "freshness": "fresh"
       },
       "MUFG": {
-        "requested_date": "2027-01-01",
+        "requested_date": "2027-01-02",
         "observation_date": "2026-12-30",
         "calendar": "XTKS",
         "calendar_scope": "primary_equity",
@@ -685,7 +685,7 @@
         "freshness": "fresh"
       },
       "SMFG": {
-        "requested_date": "2027-01-01",
+        "requested_date": "2027-01-02",
         "observation_date": "2026-12-30",
         "calendar": "XTKS",
         "calendar_scope": "primary_equity",
@@ -698,7 +698,7 @@
         "freshness": "fresh"
       },
       "MFG": {
-        "requested_date": "2027-01-01",
+        "requested_date": "2027-01-02",
         "observation_date": "2026-12-30",
         "calendar": "XTKS",
         "calendar_scope": "primary_equity",
@@ -713,7 +713,7 @@
     },
     "covar": {
       "JPM": {
-        "requested_date": "2027-01-01",
+        "requested_date": "2027-01-02",
         "observation_date": "2026-12-31",
         "calendar": "XNYS",
         "calendar_scope": "primary_equity",
@@ -726,7 +726,7 @@
         "freshness": "fresh"
       },
       "BAC": {
-        "requested_date": "2027-01-01",
+        "requested_date": "2027-01-02",
         "observation_date": "2026-12-31",
         "calendar": "XNYS",
         "calendar_scope": "primary_equity",
@@ -739,7 +739,7 @@
         "freshness": "fresh"
       },
       "C": {
-        "requested_date": "2027-01-01",
+        "requested_date": "2027-01-02",
         "observation_date": "2026-12-31",
         "calendar": "XNYS",
         "calendar_scope": "primary_equity",
@@ -752,7 +752,7 @@
         "freshness": "fresh"
       },
       "WFC": {
-        "requested_date": "2027-01-01",
+        "requested_date": "2027-01-02",
         "observation_date": "2026-12-31",
         "calendar": "XNYS",
         "calendar_scope": "primary_equity",
@@ -765,7 +765,7 @@
         "freshness": "fresh"
       },
       "GS": {
-        "requested_date": "2027-01-01",
+        "requested_date": "2027-01-02",
         "observation_date": "2026-12-31",
         "calendar": "XNYS",
         "calendar_scope": "primary_equity",
@@ -778,7 +778,7 @@
         "freshness": "fresh"
       },
       "MS": {
-        "requested_date": "2027-01-01",
+        "requested_date": "2027-01-02",
         "observation_date": "2026-12-31",
         "calendar": "XNYS",
         "calendar_scope": "primary_equity",
@@ -791,7 +791,7 @@
         "freshness": "fresh"
       },
       "BK": {
-        "requested_date": "2027-01-01",
+        "requested_date": "2027-01-02",
         "observation_date": null,
         "calendar": "XNYS",
         "calendar_scope": "primary_equity",
@@ -804,7 +804,7 @@
         "freshness": "unavailable"
       },
       "STT": {
-        "requested_date": "2027-01-01",
+        "requested_date": "2027-01-02",
         "observation_date": "2026-12-31",
         "calendar": "XNYS",
         "calendar_scope": "primary_equity",
@@ -817,7 +817,7 @@
         "freshness": "fresh"
       },
       "ICBC": {
-        "requested_date": "2027-01-01",
+        "requested_date": "2027-01-02",
         "observation_date": "2026-12-31",
         "calendar": "XHKG",
         "calendar_scope": "primary_equity",
@@ -830,7 +830,7 @@
         "freshness": "fresh"
       },
       "CCB": {
-        "requested_date": "2027-01-01",
+        "requested_date": "2027-01-02",
         "observation_date": "2026-12-31",
         "calendar": "XHKG",
         "calendar_scope": "primary_equity",
@@ -843,7 +843,7 @@
         "freshness": "fresh"
       },
       "ABC": {
-        "requested_date": "2027-01-01",
+        "requested_date": "2027-01-02",
         "observation_date": "2026-12-31",
         "calendar": "XHKG",
         "calendar_scope": "primary_equity",
@@ -856,7 +856,7 @@
         "freshness": "fresh"
       },
       "BOC": {
-        "requested_date": "2027-01-01",
+        "requested_date": "2027-01-02",
         "observation_date": "2026-12-31",
         "calendar": "XHKG",
         "calendar_scope": "primary_equity",
@@ -869,7 +869,7 @@
         "freshness": "fresh"
       },
       "BOCOM": {
-        "requested_date": "2027-01-01",
+        "requested_date": "2027-01-02",
         "observation_date": "2026-12-31",
         "calendar": "XHKG",
         "calendar_scope": "primary_equity",
@@ -882,72 +882,72 @@
         "freshness": "fresh"
       },
       "HSBC": {
-        "requested_date": "2027-01-01",
-        "observation_date": "2026-12-30",
+        "requested_date": "2027-01-02",
+        "observation_date": "2026-12-31",
         "calendar": "XLON",
         "calendar_scope": "primary_equity",
         "expected_session_date": "2026-12-31",
         "status": "market_closed",
         "calendar_version": "4.13.5",
         "is_session": false,
-        "up_to_date": false,
-        "as_of": "2026-12-30",
-        "freshness": "stale"
+        "up_to_date": true,
+        "as_of": "2026-12-31",
+        "freshness": "fresh"
       },
       "BARC": {
-        "requested_date": "2027-01-01",
-        "observation_date": "2026-12-30",
+        "requested_date": "2027-01-02",
+        "observation_date": "2026-12-31",
         "calendar": "XLON",
         "calendar_scope": "primary_equity",
         "expected_session_date": "2026-12-31",
         "status": "market_closed",
         "calendar_version": "4.13.5",
         "is_session": false,
-        "up_to_date": false,
-        "as_of": "2026-12-30",
-        "freshness": "stale"
+        "up_to_date": true,
+        "as_of": "2026-12-31",
+        "freshness": "fresh"
       },
       "STAN": {
-        "requested_date": "2027-01-01",
-        "observation_date": "2026-12-30",
+        "requested_date": "2027-01-02",
+        "observation_date": "2026-12-31",
         "calendar": "XLON",
         "calendar_scope": "primary_equity",
         "expected_session_date": "2026-12-31",
         "status": "market_closed",
         "calendar_version": "4.13.5",
         "is_session": false,
-        "up_to_date": false,
-        "as_of": "2026-12-30",
-        "freshness": "stale"
+        "up_to_date": true,
+        "as_of": "2026-12-31",
+        "freshness": "fresh"
       },
       "BNP": {
-        "requested_date": "2027-01-01",
-        "observation_date": "2026-12-30",
+        "requested_date": "2027-01-02",
+        "observation_date": "2026-12-31",
         "calendar": "XPAR",
         "calendar_scope": "primary_equity",
         "expected_session_date": "2026-12-31",
         "status": "market_closed",
         "calendar_version": "4.13.5",
         "is_session": false,
-        "up_to_date": false,
-        "as_of": "2026-12-30",
-        "freshness": "stale"
+        "up_to_date": true,
+        "as_of": "2026-12-31",
+        "freshness": "fresh"
       },
       "GLE": {
-        "requested_date": "2027-01-01",
-        "observation_date": "2026-12-30",
+        "requested_date": "2027-01-02",
+        "observation_date": "2026-12-31",
         "calendar": "XPAR",
         "calendar_scope": "primary_equity",
         "expected_session_date": "2026-12-31",
         "status": "market_closed",
         "calendar_version": "4.13.5",
         "is_session": false,
-        "up_to_date": false,
-        "as_of": "2026-12-30",
-        "freshness": "stale"
+        "up_to_date": true,
+        "as_of": "2026-12-31",
+        "freshness": "fresh"
       },
       "DBK": {
-        "requested_date": "2027-01-01",
+        "requested_date": "2027-01-02",
         "observation_date": "2026-12-30",
         "calendar": "XETR",
         "calendar_scope": "primary_equity",
@@ -960,7 +960,7 @@
         "freshness": "fresh"
       },
       "UBS": {
-        "requested_date": "2027-01-01",
+        "requested_date": "2027-01-02",
         "observation_date": "2026-12-30",
         "calendar": "XSWX",
         "calendar_scope": "primary_equity",
@@ -973,33 +973,33 @@
         "freshness": "fresh"
       },
       "ING": {
-        "requested_date": "2027-01-01",
-        "observation_date": "2026-12-30",
+        "requested_date": "2027-01-02",
+        "observation_date": "2026-12-31",
         "calendar": "XAMS",
         "calendar_scope": "primary_equity",
         "expected_session_date": "2026-12-31",
         "status": "market_closed",
         "calendar_version": "4.13.5",
         "is_session": false,
-        "up_to_date": false,
-        "as_of": "2026-12-30",
-        "freshness": "stale"
+        "up_to_date": true,
+        "as_of": "2026-12-31",
+        "freshness": "fresh"
       },
       "SAN": {
-        "requested_date": "2027-01-01",
-        "observation_date": "2026-12-30",
+        "requested_date": "2027-01-02",
+        "observation_date": "2026-12-31",
         "calendar": "XMAD",
         "calendar_scope": "primary_equity",
         "expected_session_date": "2026-12-31",
         "status": "market_closed",
         "calendar_version": "4.13.5",
         "is_session": false,
-        "up_to_date": false,
-        "as_of": "2026-12-30",
-        "freshness": "stale"
+        "up_to_date": true,
+        "as_of": "2026-12-31",
+        "freshness": "fresh"
       },
       "RBC": {
-        "requested_date": "2027-01-01",
+        "requested_date": "2027-01-02",
         "observation_date": "2026-12-31",
         "calendar": "XTSE",
         "calendar_scope": "primary_equity",
@@ -1012,7 +1012,7 @@
         "freshness": "fresh"
       },
       "TD": {
-        "requested_date": "2027-01-01",
+        "requested_date": "2027-01-02",
         "observation_date": "2026-12-31",
         "calendar": "XTSE",
         "calendar_scope": "primary_equity",
@@ -1025,7 +1025,7 @@
         "freshness": "fresh"
       },
       "MUFG": {
-        "requested_date": "2027-01-01",
+        "requested_date": "2027-01-02",
         "observation_date": "2026-12-30",
         "calendar": "XTKS",
         "calendar_scope": "primary_equity",
@@ -1038,7 +1038,7 @@
         "freshness": "fresh"
       },
       "SMFG": {
-        "requested_date": "2027-01-01",
+        "requested_date": "2027-01-02",
         "observation_date": "2026-12-30",
         "calendar": "XTKS",
         "calendar_scope": "primary_equity",
@@ -1051,7 +1051,7 @@
         "freshness": "fresh"
       },
       "MFG": {
-        "requested_date": "2027-01-01",
+        "requested_date": "2027-01-02",
         "observation_date": "2026-12-30",
         "calendar": "XTKS",
         "calendar_scope": "primary_equity",
@@ -1066,7 +1066,7 @@
     },
     "delta_covar": {
       "JPM": {
-        "requested_date": "2027-01-01",
+        "requested_date": "2027-01-02",
         "observation_date": "2026-12-31",
         "calendar": "XNYS",
         "calendar_scope": "primary_equity",
@@ -1079,7 +1079,7 @@
         "freshness": "fresh"
       },
       "BAC": {
-        "requested_date": "2027-01-01",
+        "requested_date": "2027-01-02",
         "observation_date": "2026-12-31",
         "calendar": "XNYS",
         "calendar_scope": "primary_equity",
@@ -1092,7 +1092,7 @@
         "freshness": "fresh"
       },
       "C": {
-        "requested_date": "2027-01-01",
+        "requested_date": "2027-01-02",
         "observation_date": "2026-12-31",
         "calendar": "XNYS",
         "calendar_scope": "primary_equity",
@@ -1105,7 +1105,7 @@
         "freshness": "fresh"
       },
       "WFC": {
-        "requested_date": "2027-01-01",
+        "requested_date": "2027-01-02",
         "observation_date": "2026-12-31",
         "calendar": "XNYS",
         "calendar_scope": "primary_equity",
@@ -1118,7 +1118,7 @@
         "freshness": "fresh"
       },
       "GS": {
-        "requested_date": "2027-01-01",
+        "requested_date": "2027-01-02",
         "observation_date": "2026-12-31",
         "calendar": "XNYS",
         "calendar_scope": "primary_equity",
@@ -1131,7 +1131,7 @@
         "freshness": "fresh"
       },
       "MS": {
-        "requested_date": "2027-01-01",
+        "requested_date": "2027-01-02",
         "observation_date": "2026-12-31",
         "calendar": "XNYS",
         "calendar_scope": "primary_equity",
@@ -1144,7 +1144,7 @@
         "freshness": "fresh"
       },
       "BK": {
-        "requested_date": "2027-01-01",
+        "requested_date": "2027-01-02",
         "observation_date": null,
         "calendar": "XNYS",
         "calendar_scope": "primary_equity",
@@ -1157,7 +1157,7 @@
         "freshness": "unavailable"
       },
       "STT": {
-        "requested_date": "2027-01-01",
+        "requested_date": "2027-01-02",
         "observation_date": "2026-12-31",
         "calendar": "XNYS",
         "calendar_scope": "primary_equity",
@@ -1170,7 +1170,7 @@
         "freshness": "fresh"
       },
       "ICBC": {
-        "requested_date": "2027-01-01",
+        "requested_date": "2027-01-02",
         "observation_date": "2026-12-31",
         "calendar": "XHKG",
         "calendar_scope": "primary_equity",
@@ -1183,7 +1183,7 @@
         "freshness": "fresh"
       },
       "CCB": {
-        "requested_date": "2027-01-01",
+        "requested_date": "2027-01-02",
         "observation_date": "2026-12-31",
         "calendar": "XHKG",
         "calendar_scope": "primary_equity",
@@ -1196,7 +1196,7 @@
         "freshness": "fresh"
       },
       "ABC": {
-        "requested_date": "2027-01-01",
+        "requested_date": "2027-01-02",
         "observation_date": "2026-12-31",
         "calendar": "XHKG",
         "calendar_scope": "primary_equity",
@@ -1209,7 +1209,7 @@
         "freshness": "fresh"
       },
       "BOC": {
-        "requested_date": "2027-01-01",
+        "requested_date": "2027-01-02",
         "observation_date": "2026-12-31",
         "calendar": "XHKG",
         "calendar_scope": "primary_equity",
@@ -1222,7 +1222,7 @@
         "freshness": "fresh"
       },
       "BOCOM": {
-        "requested_date": "2027-01-01",
+        "requested_date": "2027-01-02",
         "observation_date": "2026-12-31",
         "calendar": "XHKG",
         "calendar_scope": "primary_equity",
@@ -1235,72 +1235,72 @@
         "freshness": "fresh"
       },
       "HSBC": {
-        "requested_date": "2027-01-01",
-        "observation_date": "2026-12-30",
+        "requested_date": "2027-01-02",
+        "observation_date": "2026-12-31",
         "calendar": "XLON",
         "calendar_scope": "primary_equity",
         "expected_session_date": "2026-12-31",
         "status": "market_closed",
         "calendar_version": "4.13.5",
         "is_session": false,
-        "up_to_date": false,
-        "as_of": "2026-12-30",
-        "freshness": "stale"
+        "up_to_date": true,
+        "as_of": "2026-12-31",
+        "freshness": "fresh"
       },
       "BARC": {
-        "requested_date": "2027-01-01",
-        "observation_date": "2026-12-30",
+        "requested_date": "2027-01-02",
+        "observation_date": "2026-12-31",
         "calendar": "XLON",
         "calendar_scope": "primary_equity",
         "expected_session_date": "2026-12-31",
         "status": "market_closed",
         "calendar_version": "4.13.5",
         "is_session": false,
-        "up_to_date": false,
-        "as_of": "2026-12-30",
-        "freshness": "stale"
+        "up_to_date": true,
+        "as_of": "2026-12-31",
+        "freshness": "fresh"
       },
       "STAN": {
-        "requested_date": "2027-01-01",
-        "observation_date": "2026-12-30",
+        "requested_date": "2027-01-02",
+        "observation_date": "2026-12-31",
         "calendar": "XLON",
         "calendar_scope": "primary_equity",
         "expected_session_date": "2026-12-31",
         "status": "market_closed",
         "calendar_version": "4.13.5",
         "is_session": false,
-        "up_to_date": false,
-        "as_of": "2026-12-30",
-        "freshness": "stale"
+        "up_to_date": true,
+        "as_of": "2026-12-31",
+        "freshness": "fresh"
       },
       "BNP": {
-        "requested_date": "2027-01-01",
-        "observation_date": "2026-12-30",
+        "requested_date": "2027-01-02",
+        "observation_date": "2026-12-31",
         "calendar": "XPAR",
         "calendar_scope": "primary_equity",
         "expected_session_date": "2026-12-31",
         "status": "market_closed",
         "calendar_version": "4.13.5",
         "is_session": false,
-        "up_to_date": false,
-        "as_of": "2026-12-30",
-        "freshness": "stale"
+        "up_to_date": true,
+        "as_of": "2026-12-31",
+        "freshness": "fresh"
       },
       "GLE": {
-        "requested_date": "2027-01-01",
-        "observation_date": "2026-12-30",
+        "requested_date": "2027-01-02",
+        "observation_date": "2026-12-31",
         "calendar": "XPAR",
         "calendar_scope": "primary_equity",
         "expected_session_date": "2026-12-31",
         "status": "market_closed",
         "calendar_version": "4.13.5",
         "is_session": false,
-        "up_to_date": false,
-        "as_of": "2026-12-30",
-        "freshness": "stale"
+        "up_to_date": true,
+        "as_of": "2026-12-31",
+        "freshness": "fresh"
       },
       "DBK": {
-        "requested_date": "2027-01-01",
+        "requested_date": "2027-01-02",
         "observation_date": "2026-12-30",
         "calendar": "XETR",
         "calendar_scope": "primary_equity",
@@ -1313,7 +1313,7 @@
         "freshness": "fresh"
       },
       "UBS": {
-        "requested_date": "2027-01-01",
+        "requested_date": "2027-01-02",
         "observation_date": "2026-12-30",
         "calendar": "XSWX",
         "calendar_scope": "primary_equity",
@@ -1326,33 +1326,33 @@
         "freshness": "fresh"
       },
       "ING": {
-        "requested_date": "2027-01-01",
-        "observation_date": "2026-12-30",
+        "requested_date": "2027-01-02",
+        "observation_date": "2026-12-31",
         "calendar": "XAMS",
         "calendar_scope": "primary_equity",
         "expected_session_date": "2026-12-31",
         "status": "market_closed",
         "calendar_version": "4.13.5",
         "is_session": false,
-        "up_to_date": false,
-        "as_of": "2026-12-30",
-        "freshness": "stale"
+        "up_to_date": true,
+        "as_of": "2026-12-31",
+        "freshness": "fresh"
       },
       "SAN": {
-        "requested_date": "2027-01-01",
-        "observation_date": "2026-12-30",
+        "requested_date": "2027-01-02",
+        "observation_date": "2026-12-31",
         "calendar": "XMAD",
         "calendar_scope": "primary_equity",
         "expected_session_date": "2026-12-31",
         "status": "market_closed",
         "calendar_version": "4.13.5",
         "is_session": false,
-        "up_to_date": false,
-        "as_of": "2026-12-30",
-        "freshness": "stale"
+        "up_to_date": true,
+        "as_of": "2026-12-31",
+        "freshness": "fresh"
       },
       "RBC": {
-        "requested_date": "2027-01-01",
+        "requested_date": "2027-01-02",
         "observation_date": "2026-12-31",
         "calendar": "XTSE",
         "calendar_scope": "primary_equity",
@@ -1365,7 +1365,7 @@
         "freshness": "fresh"
       },
       "TD": {
-        "requested_date": "2027-01-01",
+        "requested_date": "2027-01-02",
         "observation_date": "2026-12-31",
         "calendar": "XTSE",
         "calendar_scope": "primary_equity",
@@ -1378,7 +1378,7 @@
         "freshness": "fresh"
       },
       "MUFG": {
-        "requested_date": "2027-01-01",
+        "requested_date": "2027-01-02",
         "observation_date": "2026-12-30",
         "calendar": "XTKS",
         "calendar_scope": "primary_equity",
@@ -1391,7 +1391,7 @@
         "freshness": "fresh"
       },
       "SMFG": {
-        "requested_date": "2027-01-01",
+        "requested_date": "2027-01-02",
         "observation_date": "2026-12-30",
         "calendar": "XTKS",
         "calendar_scope": "primary_equity",
@@ -1404,7 +1404,7 @@
         "freshness": "fresh"
       },
       "MFG": {
-        "requested_date": "2027-01-01",
+        "requested_date": "2027-01-02",
         "observation_date": "2026-12-30",
         "calendar": "XTKS",
         "calendar_scope": "primary_equity",
@@ -1419,7 +1419,7 @@
     },
     "srisk_usd_bn": {
       "JPM": {
-        "requested_date": "2027-01-01",
+        "requested_date": "2027-01-02",
         "observation_date": "2026-12-31",
         "calendar": "XNYS",
         "calendar_scope": "primary_equity",
@@ -1432,7 +1432,7 @@
         "freshness": "fresh"
       },
       "BAC": {
-        "requested_date": "2027-01-01",
+        "requested_date": "2027-01-02",
         "observation_date": "2026-12-31",
         "calendar": "XNYS",
         "calendar_scope": "primary_equity",
@@ -1445,7 +1445,7 @@
         "freshness": "fresh"
       },
       "C": {
-        "requested_date": "2027-01-01",
+        "requested_date": "2027-01-02",
         "observation_date": "2026-12-31",
         "calendar": "XNYS",
         "calendar_scope": "primary_equity",
@@ -1458,7 +1458,7 @@
         "freshness": "fresh"
       },
       "WFC": {
-        "requested_date": "2027-01-01",
+        "requested_date": "2027-01-02",
         "observation_date": "2026-12-31",
         "calendar": "XNYS",
         "calendar_scope": "primary_equity",
@@ -1471,7 +1471,7 @@
         "freshness": "fresh"
       },
       "GS": {
-        "requested_date": "2027-01-01",
+        "requested_date": "2027-01-02",
         "observation_date": "2026-12-31",
         "calendar": "XNYS",
         "calendar_scope": "primary_equity",
@@ -1484,7 +1484,7 @@
         "freshness": "fresh"
       },
       "MS": {
-        "requested_date": "2027-01-01",
+        "requested_date": "2027-01-02",
         "observation_date": "2026-12-31",
         "calendar": "XNYS",
         "calendar_scope": "primary_equity",
@@ -1497,7 +1497,7 @@
         "freshness": "fresh"
       },
       "BK": {
-        "requested_date": "2027-01-01",
+        "requested_date": "2027-01-02",
         "observation_date": null,
         "calendar": "XNYS",
         "calendar_scope": "primary_equity",
@@ -1510,7 +1510,7 @@
         "freshness": "unavailable"
       },
       "STT": {
-        "requested_date": "2027-01-01",
+        "requested_date": "2027-01-02",
         "observation_date": "2026-12-31",
         "calendar": "XNYS",
         "calendar_scope": "primary_equity",
@@ -1523,7 +1523,7 @@
         "freshness": "fresh"
       },
       "ICBC": {
-        "requested_date": "2027-01-01",
+        "requested_date": "2027-01-02",
         "observation_date": null,
         "calendar": "XHKG",
         "calendar_scope": "primary_equity",
@@ -1536,7 +1536,7 @@
         "freshness": "unavailable"
       },
       "CCB": {
-        "requested_date": "2027-01-01",
+        "requested_date": "2027-01-02",
         "observation_date": null,
         "calendar": "XHKG",
         "calendar_scope": "primary_equity",
@@ -1549,7 +1549,7 @@
         "freshness": "unavailable"
       },
       "ABC": {
-        "requested_date": "2027-01-01",
+        "requested_date": "2027-01-02",
         "observation_date": null,
         "calendar": "XHKG",
         "calendar_scope": "primary_equity",
@@ -1562,7 +1562,7 @@
         "freshness": "unavailable"
       },
       "BOC": {
-        "requested_date": "2027-01-01",
+        "requested_date": "2027-01-02",
         "observation_date": null,
         "calendar": "XHKG",
         "calendar_scope": "primary_equity",
@@ -1575,7 +1575,7 @@
         "freshness": "unavailable"
       },
       "BOCOM": {
-        "requested_date": "2027-01-01",
+        "requested_date": "2027-01-02",
         "observation_date": null,
         "calendar": "XHKG",
         "calendar_scope": "primary_equity",
@@ -1588,7 +1588,7 @@
         "freshness": "unavailable"
       },
       "HSBC": {
-        "requested_date": "2027-01-01",
+        "requested_date": "2027-01-02",
         "observation_date": null,
         "calendar": "XLON",
         "calendar_scope": "primary_equity",
@@ -1601,59 +1601,59 @@
         "freshness": "unavailable"
       },
       "BARC": {
-        "requested_date": "2027-01-01",
-        "observation_date": null,
+        "requested_date": "2027-01-02",
+        "observation_date": "2026-12-31",
         "calendar": "XLON",
         "calendar_scope": "primary_equity",
         "expected_session_date": "2026-12-31",
         "status": "market_closed",
         "calendar_version": "4.13.5",
         "is_session": false,
-        "up_to_date": false,
-        "as_of": null,
-        "freshness": "unavailable"
+        "up_to_date": true,
+        "as_of": "2026-12-31",
+        "freshness": "fresh"
       },
       "STAN": {
-        "requested_date": "2027-01-01",
-        "observation_date": null,
+        "requested_date": "2027-01-02",
+        "observation_date": "2026-12-31",
         "calendar": "XLON",
         "calendar_scope": "primary_equity",
         "expected_session_date": "2026-12-31",
         "status": "market_closed",
         "calendar_version": "4.13.5",
         "is_session": false,
-        "up_to_date": false,
-        "as_of": null,
-        "freshness": "unavailable"
+        "up_to_date": true,
+        "as_of": "2026-12-31",
+        "freshness": "fresh"
       },
       "BNP": {
-        "requested_date": "2027-01-01",
-        "observation_date": null,
+        "requested_date": "2027-01-02",
+        "observation_date": "2026-12-31",
         "calendar": "XPAR",
         "calendar_scope": "primary_equity",
         "expected_session_date": "2026-12-31",
         "status": "market_closed",
         "calendar_version": "4.13.5",
         "is_session": false,
-        "up_to_date": false,
-        "as_of": null,
-        "freshness": "unavailable"
+        "up_to_date": true,
+        "as_of": "2026-12-31",
+        "freshness": "fresh"
       },
       "GLE": {
-        "requested_date": "2027-01-01",
-        "observation_date": null,
+        "requested_date": "2027-01-02",
+        "observation_date": "2026-12-31",
         "calendar": "XPAR",
         "calendar_scope": "primary_equity",
         "expected_session_date": "2026-12-31",
         "status": "market_closed",
         "calendar_version": "4.13.5",
         "is_session": false,
-        "up_to_date": false,
-        "as_of": null,
-        "freshness": "unavailable"
+        "up_to_date": true,
+        "as_of": "2026-12-31",
+        "freshness": "fresh"
       },
       "DBK": {
-        "requested_date": "2027-01-01",
+        "requested_date": "2027-01-02",
         "observation_date": "2026-12-30",
         "calendar": "XETR",
         "calendar_scope": "primary_equity",
@@ -1666,7 +1666,7 @@
         "freshness": "fresh"
       },
       "UBS": {
-        "requested_date": "2027-01-01",
+        "requested_date": "2027-01-02",
         "observation_date": "2026-12-30",
         "calendar": "XSWX",
         "calendar_scope": "primary_equity",
@@ -1679,33 +1679,33 @@
         "freshness": "fresh"
       },
       "ING": {
-        "requested_date": "2027-01-01",
-        "observation_date": null,
+        "requested_date": "2027-01-02",
+        "observation_date": "2026-12-31",
         "calendar": "XAMS",
         "calendar_scope": "primary_equity",
         "expected_session_date": "2026-12-31",
         "status": "market_closed",
         "calendar_version": "4.13.5",
         "is_session": false,
-        "up_to_date": false,
-        "as_of": null,
-        "freshness": "unavailable"
+        "up_to_date": true,
+        "as_of": "2026-12-31",
+        "freshness": "fresh"
       },
       "SAN": {
-        "requested_date": "2027-01-01",
-        "observation_date": null,
+        "requested_date": "2027-01-02",
+        "observation_date": "2026-12-31",
         "calendar": "XMAD",
         "calendar_scope": "primary_equity",
         "expected_session_date": "2026-12-31",
         "status": "market_closed",
         "calendar_version": "4.13.5",
         "is_session": false,
-        "up_to_date": false,
-        "as_of": null,
-        "freshness": "unavailable"
+        "up_to_date": true,
+        "as_of": "2026-12-31",
+        "freshness": "fresh"
       },
       "RBC": {
-        "requested_date": "2027-01-01",
+        "requested_date": "2027-01-02",
         "observation_date": "2026-12-31",
         "calendar": "XTSE",
         "calendar_scope": "primary_equity",
@@ -1718,7 +1718,7 @@
         "freshness": "fresh"
       },
       "TD": {
-        "requested_date": "2027-01-01",
+        "requested_date": "2027-01-02",
         "observation_date": "2026-12-31",
         "calendar": "XTSE",
         "calendar_scope": "primary_equity",
@@ -1731,7 +1731,7 @@
         "freshness": "fresh"
       },
       "MUFG": {
-        "requested_date": "2027-01-01",
+        "requested_date": "2027-01-02",
         "observation_date": "2026-12-30",
         "calendar": "XTKS",
         "calendar_scope": "primary_equity",
@@ -1744,7 +1744,7 @@
         "freshness": "fresh"
       },
       "SMFG": {
-        "requested_date": "2027-01-01",
+        "requested_date": "2027-01-02",
         "observation_date": "2026-12-30",
         "calendar": "XTKS",
         "calendar_scope": "primary_equity",
@@ -1757,7 +1757,7 @@
         "freshness": "fresh"
       },
       "MFG": {
-        "requested_date": "2027-01-01",
+        "requested_date": "2027-01-02",
         "observation_date": "2026-12-30",
         "calendar": "XTKS",
         "calendar_scope": "primary_equity",
@@ -1772,17 +1772,17 @@
     }
   },
   "fresh_count_by_metric": {
-    "mes": 19,
-    "lrmes": 19,
-    "covar": 19,
-    "delta_covar": 19,
-    "srisk_usd_bn": 14
+    "mes": 26,
+    "lrmes": 26,
+    "covar": 26,
+    "delta_covar": 26,
+    "srisk_usd_bn": 20
   },
   "eligible_count": 27,
   "minimum_ratio": 0.8,
   "bank_status": {
     "JPM": {
-      "requested_date": "2027-01-01",
+      "requested_date": "2027-01-02",
       "observation_date": "2026-12-31",
       "calendar": "XNYS",
       "calendar_scope": "primary_equity",
@@ -1793,7 +1793,7 @@
       "up_to_date": true
     },
     "BAC": {
-      "requested_date": "2027-01-01",
+      "requested_date": "2027-01-02",
       "observation_date": "2026-12-31",
       "calendar": "XNYS",
       "calendar_scope": "primary_equity",
@@ -1804,7 +1804,7 @@
       "up_to_date": true
     },
     "C": {
-      "requested_date": "2027-01-01",
+      "requested_date": "2027-01-02",
       "observation_date": "2026-12-31",
       "calendar": "XNYS",
       "calendar_scope": "primary_equity",
@@ -1815,7 +1815,7 @@
       "up_to_date": true
     },
     "WFC": {
-      "requested_date": "2027-01-01",
+      "requested_date": "2027-01-02",
       "observation_date": "2026-12-31",
       "calendar": "XNYS",
       "calendar_scope": "primary_equity",
@@ -1826,7 +1826,7 @@
       "up_to_date": true
     },
     "GS": {
-      "requested_date": "2027-01-01",
+      "requested_date": "2027-01-02",
       "observation_date": "2026-12-31",
       "calendar": "XNYS",
       "calendar_scope": "primary_equity",
@@ -1837,7 +1837,7 @@
       "up_to_date": true
     },
     "MS": {
-      "requested_date": "2027-01-01",
+      "requested_date": "2027-01-02",
       "observation_date": "2026-12-31",
       "calendar": "XNYS",
       "calendar_scope": "primary_equity",
@@ -1848,7 +1848,7 @@
       "up_to_date": true
     },
     "BK": {
-      "requested_date": "2027-01-01",
+      "requested_date": "2027-01-02",
       "observation_date": null,
       "calendar": "XNYS",
       "calendar_scope": "primary_equity",
@@ -1859,7 +1859,7 @@
       "up_to_date": false
     },
     "STT": {
-      "requested_date": "2027-01-01",
+      "requested_date": "2027-01-02",
       "observation_date": "2026-12-31",
       "calendar": "XNYS",
       "calendar_scope": "primary_equity",
@@ -1870,7 +1870,7 @@
       "up_to_date": true
     },
     "ICBC": {
-      "requested_date": "2027-01-01",
+      "requested_date": "2027-01-02",
       "observation_date": null,
       "calendar": "XHKG",
       "calendar_scope": "primary_equity",
@@ -1881,7 +1881,7 @@
       "up_to_date": false
     },
     "CCB": {
-      "requested_date": "2027-01-01",
+      "requested_date": "2027-01-02",
       "observation_date": null,
       "calendar": "XHKG",
       "calendar_scope": "primary_equity",
@@ -1892,7 +1892,7 @@
       "up_to_date": false
     },
     "ABC": {
-      "requested_date": "2027-01-01",
+      "requested_date": "2027-01-02",
       "observation_date": null,
       "calendar": "XHKG",
       "calendar_scope": "primary_equity",
@@ -1903,7 +1903,7 @@
       "up_to_date": false
     },
     "BOC": {
-      "requested_date": "2027-01-01",
+      "requested_date": "2027-01-02",
       "observation_date": null,
       "calendar": "XHKG",
       "calendar_scope": "primary_equity",
@@ -1914,7 +1914,7 @@
       "up_to_date": false
     },
     "BOCOM": {
-      "requested_date": "2027-01-01",
+      "requested_date": "2027-01-02",
       "observation_date": null,
       "calendar": "XHKG",
       "calendar_scope": "primary_equity",
@@ -1925,7 +1925,7 @@
       "up_to_date": false
     },
     "HSBC": {
-      "requested_date": "2027-01-01",
+      "requested_date": "2027-01-02",
       "observation_date": null,
       "calendar": "XLON",
       "calendar_scope": "primary_equity",
@@ -1936,40 +1936,40 @@
       "up_to_date": false
     },
     "BARC": {
-      "requested_date": "2027-01-01",
-      "observation_date": null,
+      "requested_date": "2027-01-02",
+      "observation_date": "2026-12-31",
       "calendar": "XLON",
       "calendar_scope": "primary_equity",
       "expected_session_date": "2026-12-31",
       "status": "market_closed",
       "calendar_version": "4.13.5",
       "is_session": false,
-      "up_to_date": false
+      "up_to_date": true
     },
     "STAN": {
-      "requested_date": "2027-01-01",
-      "observation_date": null,
+      "requested_date": "2027-01-02",
+      "observation_date": "2026-12-31",
       "calendar": "XLON",
       "calendar_scope": "primary_equity",
       "expected_session_date": "2026-12-31",
       "status": "market_closed",
       "calendar_version": "4.13.5",
       "is_session": false,
-      "up_to_date": false
+      "up_to_date": true
     },
     "BNP": {
-      "requested_date": "2027-01-01",
-      "observation_date": null,
+      "requested_date": "2027-01-02",
+      "observation_date": "2026-12-31",
       "calendar": "XPAR",
       "calendar_scope": "primary_equity",
       "expected_session_date": "2026-12-31",
       "status": "market_closed",
       "calendar_version": "4.13.5",
       "is_session": false,
-      "up_to_date": false
+      "up_to_date": true
     },
     "ACA": {
-      "requested_date": "2027-01-01",
+      "requested_date": "2027-01-02",
       "observation_date": null,
       "calendar": null,
       "calendar_scope": "primary_equity",
@@ -1978,18 +1978,18 @@
       "reason": "listed_subsidiary_not_consolidated_group_equity"
     },
     "GLE": {
-      "requested_date": "2027-01-01",
-      "observation_date": null,
+      "requested_date": "2027-01-02",
+      "observation_date": "2026-12-31",
       "calendar": "XPAR",
       "calendar_scope": "primary_equity",
       "expected_session_date": "2026-12-31",
       "status": "market_closed",
       "calendar_version": "4.13.5",
       "is_session": false,
-      "up_to_date": false
+      "up_to_date": true
     },
     "BPCE": {
-      "requested_date": "2027-01-01",
+      "requested_date": "2027-01-02",
       "observation_date": null,
       "calendar": null,
       "calendar_scope": "primary_equity",
@@ -1998,7 +1998,7 @@
       "reason": "unlisted_without_own_equity_data"
     },
     "DBK": {
-      "requested_date": "2027-01-01",
+      "requested_date": "2027-01-02",
       "observation_date": "2026-12-30",
       "calendar": "XETR",
       "calendar_scope": "primary_equity",
@@ -2009,7 +2009,7 @@
       "up_to_date": true
     },
     "UBS": {
-      "requested_date": "2027-01-01",
+      "requested_date": "2027-01-02",
       "observation_date": "2026-12-30",
       "calendar": "XSWX",
       "calendar_scope": "primary_equity",
@@ -2020,29 +2020,29 @@
       "up_to_date": true
     },
     "ING": {
-      "requested_date": "2027-01-01",
-      "observation_date": null,
+      "requested_date": "2027-01-02",
+      "observation_date": "2026-12-31",
       "calendar": "XAMS",
       "calendar_scope": "primary_equity",
       "expected_session_date": "2026-12-31",
       "status": "market_closed",
       "calendar_version": "4.13.5",
       "is_session": false,
-      "up_to_date": false
+      "up_to_date": true
     },
     "SAN": {
-      "requested_date": "2027-01-01",
-      "observation_date": null,
+      "requested_date": "2027-01-02",
+      "observation_date": "2026-12-31",
       "calendar": "XMAD",
       "calendar_scope": "primary_equity",
       "expected_session_date": "2026-12-31",
       "status": "market_closed",
       "calendar_version": "4.13.5",
       "is_session": false,
-      "up_to_date": false
+      "up_to_date": true
     },
     "RBC": {
-      "requested_date": "2027-01-01",
+      "requested_date": "2027-01-02",
       "observation_date": "2026-12-31",
       "calendar": "XTSE",
       "calendar_scope": "primary_equity",
@@ -2053,7 +2053,7 @@
       "up_to_date": true
     },
     "TD": {
-      "requested_date": "2027-01-01",
+      "requested_date": "2027-01-02",
       "observation_date": "2026-12-31",
       "calendar": "XTSE",
       "calendar_scope": "primary_equity",
@@ -2064,7 +2064,7 @@
       "up_to_date": true
     },
     "MUFG": {
-      "requested_date": "2027-01-01",
+      "requested_date": "2027-01-02",
       "observation_date": "2026-12-30",
       "calendar": "XTKS",
       "calendar_scope": "primary_equity",
@@ -2075,7 +2075,7 @@
       "up_to_date": true
     },
     "SMFG": {
-      "requested_date": "2027-01-01",
+      "requested_date": "2027-01-02",
       "observation_date": "2026-12-30",
       "calendar": "XTKS",
       "calendar_scope": "primary_equity",
@@ -2086,7 +2086,7 @@
       "up_to_date": true
     },
     "MFG": {
-      "requested_date": "2027-01-01",
+      "requested_date": "2027-01-02",
       "observation_date": "2026-12-30",
       "calendar": "XTKS",
       "calendar_scope": "primary_equity",
@@ -2098,38 +2098,36 @@
     }
   },
   "reasons": [],
-  "warnings": [
-    "INSUFFICIENT_FRESH_ELIGIBLE_COVERAGE"
-  ],
+  "warnings": [],
   "coverage_policy": "advisory",
-  "fresh_coverage_ratio": 0.7037037037037037,
+  "fresh_coverage_ratio": 0.9629629629629629,
   "data_status": "partial",
   "valid_snapshot_ids": [
     "ABC",
     "BAC",
+    "BARC",
+    "BNP",
     "BOC",
     "BOCOM",
     "C",
     "CCB",
+    "GLE",
     "GS",
+    "HSBC",
     "ICBC",
+    "ING",
     "JPM",
     "MS",
     "RBC",
+    "SAN",
+    "STAN",
     "STT",
     "TD",
     "WFC"
   ],
   "not_fresh_ids": [
-    "BARC",
-    "BK",
-    "BNP",
-    "GLE",
-    "HSBC",
-    "ING",
-    "SAN",
-    "STAN"
+    "BK"
   ],
   "decision": "accepted",
-  "run": "fe11b3921a2e4666a488d7630dd93f88"
+  "run": "64db97cc0a4644eaa282e9c025762e9d"
 }
